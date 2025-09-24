@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "description": "Server down",
+        "priority": "high",
+        "status": "in_progress",
+        "assigned_to": "Aaron Van Auken",
+        "created_at": "2025-09-24 16:14:52.183553",
+        "updated_at": "2025-09-24 16:14:52.184327"
+    },
+    {
+        "id": 2,
+        "description": "Printer issue",
+        "priority": "low",
+        "status": "open",
+        "assigned_to": null,
+        "created_at": "2025-09-24 16:14:52.184058",
+        "updated_at": "2025-09-24 16:14:52.184058"
+    },
+    {
+        "id": 3,
+        "description": "Server down",
+        "priority": "high",
+        "status": "in_progress",
+        "assigned_to": "Aaron Van Auken",
+        "created_at": "2025-09-24 16:15:43.846349",
+        "updated_at": "2025-09-24 16:15:43.847072"
+    },
+    {
+        "id": 4,
+        "description": "Printer issue",
+        "priority": "low",
+        "status": "open",
+        "assigned_to": null,
+        "created_at": "2025-09-24 16:15:43.846804",
+        "updated_at": "2025-09-24 16:15:43.846804"
+    },
+    {
+        "id": 5,
+        "description": "Server down",
+        "priority": "high",
+        "status": "in_progress",
+        "assigned_to": "Aaron Van Auken",
+        "created_at": "2025-09-24 16:15:45.975364",
+        "updated_at": "2025-09-24 16:15:45.976231"
+    },
+    {
+        "id": 6,
+        "description": "Printer issue",
+        "priority": "low",
+        "status": "open",
+        "assigned_to": null,
+        "created_at": "2025-09-24 16:15:45.975893",
+        "updated_at": "2025-09-24 16:15:45.975893"
+    },
+    {
+        "id": 7,
+        "description": "Server down",
+        "priority": "high",
+        "status": "in_progress",
+        "assigned_to": "Aaron Van Auken",
+        "created_at": "2025-09-24 16:15:47.033352",
+        "updated_at": "2025-09-24 16:15:47.034229"
+    },
+    {
+        "id": 8,
+        "description": "Printer issue",
+        "priority": "low",
+        "status": "open",
+        "assigned_to": null,
+        "created_at": "2025-09-24 16:15:47.033890",
+        "updated_at": "2025-09-24 16:15:47.033890"
+    }
+]
